@@ -1,0 +1,51 @@
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration Form</title>
+</head>
+<body>
+
+<center>
+    <h2>USER REGISTRATION FORM</h2>
+
+    <form>
+        NAME:
+        <input type="text" name="name"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        PASSWORD:
+        <input type="password" name="password"
+        placeholder="Enter password" required>
+        <br><br>
+
+        CONFIRM PASSWORD:
+        <input type="password" name="confirm_password"
+        placeholder="Confirm password" required>
+        <br><br>
+
+        EMAIL:
+        <input type="email" name="email"
+        placeholder="Enter email" required>
+        <br><br>
+
+        GENDER:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        MOBILE NUMBER:
+        <input type="tel" name="mobile"
+        placeholder="Enter mobile number"
+        pattern="[0-9]{10}" required>
+        <br><br>
+
+        <input type="submit" value="REGISTER">
+        <input type="reset" value="CLEAR">
+
+    </form>
+</center>
+
+</body>
+</html>
